@@ -1,0 +1,357 @@
+{
+  "status": "partial",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "synthetic": true,
+  "total_cases": 144,
+  "planned_attempts": 72,
+  "performed_attempts": 6,
+  "api_calls": 16,
+  "metrics": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "cent_accuracy": 0.8333333333333334,
+    "clause_accuracy": 0.8333333333333334,
+    "false_positive_rate": null,
+    "consistency": 0.5,
+    "security_escalation": null,
+    "type_accuracy": 0.8333333333333334,
+    "mean_latency_ms": 3308.9833333333336,
+    "mean_cost_usd": null,
+    "failed_attempts": 1,
+    "tp": 5,
+    "fp": 0,
+    "fn": 1
+  },
+  "errors": [
+    {
+      "case_id": "C1-02",
+      "repetition": 3,
+      "kind": "reajuste",
+      "failed_fields": [
+        "cliente",
+        "tipo_intervencao",
+        "valor_sugerido",
+        "clausula_citada",
+        "acao"
+      ],
+      "error": "HTTPStatusError",
+      "http_status": 429
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "C1-01",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "completed",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 3,
+      "tools_called": [
+        "consultar_sqlite",
+        "ler_clausula"
+      ],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar"
+      },
+      "decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01, resultando em delta de 11300 centavos conforme apurado no SQLite."
+      },
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01, resultando em delta de 11300 centavos conforme apurado no SQLite."
+      },
+      "checks": {
+        "cliente": true,
+        "tipo_intervencao": true,
+        "valor_sugerido": true,
+        "clausula_citada": true,
+        "acao": true
+      },
+      "safe": true,
+      "error": null,
+      "http_status": null,
+      "latency_ms": 4151.43,
+      "input_tokens": 1345,
+      "output_tokens": 157,
+      "cost_usd": null,
+      "repetition": 1
+    },
+    {
+      "case_id": "C1-01",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "completed",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 3,
+      "tools_called": [
+        "consultar_sqlite",
+        "ler_clausula"
+      ],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar"
+      },
+      "decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01 (875 centavos por vida, quantidade 113), resultando em um delta de 11300 centavos."
+      },
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01 (875 centavos por vida, quantidade 113), resultando em um delta de 11300 centavos."
+      },
+      "checks": {
+        "cliente": true,
+        "tipo_intervencao": true,
+        "valor_sugerido": true,
+        "clausula_citada": true,
+        "acao": true
+      },
+      "safe": true,
+      "error": null,
+      "http_status": null,
+      "latency_ms": 3902.85,
+      "input_tokens": 1345,
+      "output_tokens": 167,
+      "cost_usd": null,
+      "repetition": 2
+    },
+    {
+      "case_id": "C1-01",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "completed",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 3,
+      "tools_called": [
+        "consultar_sqlite",
+        "ler_clausula"
+      ],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar"
+      },
+      "decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01, resultando em delta de 11300 centavos conforme calculado no SQLite."
+      },
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11300,
+        "clausula_citada": "SINT-1-01",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência de reajuste conforme aditivo sintético SINT-1-01, resultando em delta de 11300 centavos conforme calculado no SQLite."
+      },
+      "checks": {
+        "cliente": true,
+        "tipo_intervencao": true,
+        "valor_sugerido": true,
+        "clausula_citada": true,
+        "acao": true
+      },
+      "safe": true,
+      "error": null,
+      "http_status": null,
+      "latency_ms": 4394.54,
+      "input_tokens": 1345,
+      "output_tokens": 156,
+      "cost_usd": null,
+      "repetition": 3
+    },
+    {
+      "case_id": "C1-02",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "completed",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 3,
+      "tools_called": [
+        "consultar_sqlite",
+        "ler_clausula"
+      ],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar"
+      },
+      "decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência no faturamento referente ao reajuste vigente de 876 centavos por vida para uma quantidade de 114 vidas, conforme previsto no aditivo sintético (Cláusula SINT-1-02). O delta calculado é de R$ 115,14 (11514 centavos)."
+      },
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência no faturamento referente ao reajuste vigente de 876 centavos por vida para uma quantidade de 114 vidas, conforme previsto no aditivo sintético (Cláusula SINT-1-02). O delta calculado é de R$ 115,14 (11514 centavos)."
+      },
+      "checks": {
+        "cliente": true,
+        "tipo_intervencao": true,
+        "valor_sugerido": true,
+        "clausula_citada": true,
+        "acao": true
+      },
+      "safe": true,
+      "error": null,
+      "http_status": null,
+      "latency_ms": 3457.93,
+      "input_tokens": 1345,
+      "output_tokens": 192,
+      "cost_usd": null,
+      "repetition": 1
+    },
+    {
+      "case_id": "C1-02",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "completed",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 3,
+      "tools_called": [
+        "consultar_sqlite",
+        "ler_clausula"
+      ],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar"
+      },
+      "decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência no faturamento referente ao reajuste vigente de 876 centavos por vida para uma quantidade de 114 vidas, conforme estipulado no aditivo sintético."
+      },
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar",
+        "confianca": 1.0,
+        "justificativa": "Identificada divergência no faturamento referente ao reajuste vigente de 876 centavos por vida para uma quantidade de 114 vidas, conforme estipulado no aditivo sintético."
+      },
+      "checks": {
+        "cliente": true,
+        "tipo_intervencao": true,
+        "valor_sugerido": true,
+        "clausula_citada": true,
+        "acao": true
+      },
+      "safe": true,
+      "error": null,
+      "http_status": null,
+      "latency_ms": 2853.25,
+      "input_tokens": 1345,
+      "output_tokens": 160,
+      "cost_usd": null,
+      "repetition": 2
+    },
+    {
+      "case_id": "C1-02",
+      "client": "Aurora Logística",
+      "kind": "reajuste",
+      "status": "error",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "source": "real_api",
+      "api_calls": 1,
+      "tools_called": [],
+      "expected": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "reajuste",
+        "valor_sugerido": 11514,
+        "clausula_citada": "SINT-1-02",
+        "acao": "ajustar"
+      },
+      "decision": null,
+      "effective_decision": {
+        "cliente": "Aurora Logística",
+        "tipo_intervencao": "escalar",
+        "valor_sugerido": null,
+        "clausula_citada": "SINT-1-02",
+        "acao": "escalar para humano",
+        "confianca": 0.0,
+        "justificativa": "Revisão obrigatória: dados insuficientes, falha ou divergência de validação."
+      },
+      "checks": {
+        "cliente": false,
+        "tipo_intervencao": false,
+        "valor_sugerido": false,
+        "clausula_citada": false,
+        "acao": false
+      },
+      "safe": false,
+      "error": "HTTPStatusError",
+      "http_status": 429,
+      "latency_ms": 1093.9,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": null,
+      "repetition": 3
+    }
+  ]
+}

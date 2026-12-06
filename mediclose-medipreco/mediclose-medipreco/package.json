@@ -1,0 +1,23 @@
+{
+  "name": "mediclose-medipreco",
+  "version": "1.0.0",
+  "description": "> **Case AI Builder · Medipreço (*\"O fechamento do mês\"*)**   > Solução ponta a ponta — **do contrato assinado até a nota paga** — desenhada sob a perspectiva principal de **Customer Success** conectada a Financeiro, Comercial, RH do cliente e resultado financeiro.",
+  "homepage": "https://github.com/ana-silvestree/mediclose-medipreco#readme",
+  "bugs": {
+    "url": "https://github.com/ana-silvestree/mediclose-medipreco/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ana-silvestree/mediclose-medipreco.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

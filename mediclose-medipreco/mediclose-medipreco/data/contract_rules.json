@@ -1,0 +1,252 @@
+[
+  {
+    "contract_id": "MP-2024-018",
+    "version": 1,
+    "cliente": "Aurora Logística",
+    "signed_date": "2024-03-12",
+    "pdf_filename": "aurora-logistica.pdf",
+    "clause_ref": "Cláusula 5 (5.1 a 5.4)",
+    "clause_summary": "Pós-pago por vida elegível (titular + dependentes no mesmo plano do titular). Plano Base R$ 7,50 e Plano Plus R$ 12,00. Apuração pela posição da base no dia 26 do mês de referência. NF no 1º dia útil do mês seguinte.",
+    "billing_unit": "vidas",
+    "counting_method": "snapshot_day",
+    "pricing_model": "by_plan",
+    "unit_price": null,
+    "plan_prices": {
+      "Base": "7.50",
+      "Plus": "12.00"
+    },
+    "tiers": [],
+    "payment_timing": "postpaid",
+    "invoice_splitting": "single_invoice",
+    "billing_cnpj": "41.220.871/0001-16",
+    "cnpjs": [
+      "41.220.871/0001-16"
+    ],
+    "cutoff_day": 26,
+    "minimum_lives": null,
+    "sla_business_days": null,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "1º dia útil do mês seguinte ao de referência (vencimento em 15 dias)",
+    "ambiguities": [
+      {
+        "code": "CUTOFF_VS_WEEKLY_UPLOAD",
+        "title": "Posição do dia 26 vs. carga semanal de terça-feira",
+        "description": "A Cláusula 5.3 define posição no dia 26, mas o RH envia arquivos semanais às terças-feiras. Desligamentos entre os dias 21 e 26 chegam no dia 27, criando divergência com a base baixada pelo RH no dia 31.",
+        "recommended_policy": "Fechar pela posição conhecida no corte e aplicar linha transparente de ajuste retroativo na NF seguinte para desligamentos anteriores ao dia 26, enviando extrato nominal antes do vencimento."
+      }
+    ]
+  },
+  {
+    "contract_id": "MP-2024-041",
+    "version": 1,
+    "cliente": "Bravo Tecnologia",
+    "signed_date": "2024-08-05",
+    "pdf_filename": "bravo-tecnologia.pdf",
+    "clause_ref": "Cláusula 4 (4.1 a 4.4)",
+    "clause_summary": "Pré-pago por titular ativo (R$ 15,00/titular; dependentes sem custo adicional). NF emitida no dia 27 do mês anterior pela base do dia 26 desse mês anterior. Diferença entre titulares cobrados antecipadamente e efetivamente ativos no mês de referência compensada na NF seguinte (crédito ou débito).",
+    "billing_unit": "titulares",
+    "counting_method": "snapshot_day",
+    "pricing_model": "flat",
+    "unit_price": "15.00",
+    "plan_prices": {},
+    "tiers": [],
+    "payment_timing": "prepaid_with_trueup",
+    "invoice_splitting": "single_invoice",
+    "billing_cnpj": "52.907.316/0001-75",
+    "cnpjs": [
+      "52.907.316/0001-75"
+    ],
+    "cutoff_day": 26,
+    "minimum_lives": null,
+    "sla_business_days": null,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "Dia 27 do mês anterior (antecipado) + compensação de competência anterior",
+    "ambiguities": [
+      {
+        "code": "TRUEUP_METRIC_UNDEFINED",
+        "title": "Métrica de 'titulares efetivamente ativos no mês' (Cláusula 4.4)",
+        "description": "O contrato exige compensar a diferença entre titulares cobrados antecipadamente e os efetivamente ativos no mês de referência, mas não especifica se a apuração final é pela posição do dia 26, média diária (pró-rata) ou titulares ativos por ao menos 1 dia.",
+        "recommended_policy": "Padronizar posição do dia 26 do mês de referência (simétrica à regra de emissão antecipada e fácil de conferir pelo RH) ou média diária pró-rata em aditivo."
+      }
+    ]
+  },
+  {
+    "contract_id": "MP-2025-006",
+    "version": 1,
+    "cliente": "Delta Benefícios",
+    "signed_date": "2025-02-03",
+    "pdf_filename": "delta-beneficios.pdf",
+    "clause_ref": "Cláusula 7 (7.1 a 7.4)",
+    "clause_summary": "Parceira revendedora. Pós-pago por vida em tabela escalonada: até 5.000 vidas R$ 10,00; de 5.001 a 10.000 R$ 9,00; acima de 10.000 R$ 8,00. Devida mensalidade integral de toda vida ativa por ao menos 1 dia no mês de referência.",
+    "billing_unit": "vidas",
+    "counting_method": "active_any_day",
+    "pricing_model": "tiered_cliff",
+    "unit_price": null,
+    "plan_prices": {},
+    "tiers": [
+      {
+        "min_lives": 1,
+        "max_lives": 5000,
+        "unit_price": "10.00"
+      },
+      {
+        "min_lives": 5001,
+        "max_lives": 10000,
+        "unit_price": "9.00"
+      },
+      {
+        "min_lives": 10001,
+        "max_lives": null,
+        "unit_price": "8.00"
+      }
+    ],
+    "payment_timing": "postpaid",
+    "invoice_splitting": "single_invoice",
+    "billing_cnpj": "60.184.533/0001-10",
+    "cnpjs": [
+      "60.184.533/0001-10"
+    ],
+    "cutoff_day": 31,
+    "minimum_lives": null,
+    "sla_business_days": null,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "1º dia útil do mês seguinte ao de referência",
+    "ambiguities": [
+      {
+        "code": "TIERED_CLIFF_EFFECT",
+        "title": "Tabela escalonada em faixa cheia (efeito degrau / cliff)",
+        "description": "A Cláusula 7.1 não explicita se a tabela é progressiva por fatias ou aplicada sobre toda a base. Em faixa cheia, 5.000 vidas custam R$ 50.000 enquanto 5.001 vidas custam R$ 45.009 — uma distorção de R$ 4.991 por 1 vida.",
+        "recommended_policy": "Aplicar a tabela atual fielmente com alertas de proximidade de faixa e propor migração para tabela progressiva por fatias na renovação."
+      },
+      {
+        "code": "ERRONEOUS_UPLOAD_REVERSAL",
+        "title": "Carga errada estornada pelo suporte vs. Cláusula 7.2 e 7.3",
+        "description": "A Cláusula 7.3 responsabiliza a parceira pela exatidão da base, mas a carga errada de 600 vidas (07/10) foi revertida pelo suporte Medipreço (09/10). Cobrá-las sem política formal de estorno gera forte atrito comercial.",
+        "recommended_policy": "Classificar estornos operacionais aprovados pelo suporte como 'is_reversal = true' (excluídos da contagem faturável) mediante auditoria de ausência de sinistro/uso no período."
+      }
+    ]
+  },
+  {
+    "contract_id": "MP-2025-033",
+    "version": 1,
+    "cliente": "Estrela Indústria",
+    "signed_date": "2025-06-09",
+    "pdf_filename": "estrela-industria.pdf",
+    "clause_ref": "Cláusula 5 (5.1 a 5.4)",
+    "clause_summary": "Pós-pago por vida elegível (matriz + filial consolidadas), R$ 9,50/vida, apurada pela posição no dia 26. Faturamento mínimo garantido de 500 vidas/mês (R$ 4.750,00). Contratante deve informar admissões e desligamentos em até 5 dias úteis. Única NF contra a matriz.",
+    "billing_unit": "vidas",
+    "counting_method": "snapshot_day",
+    "pricing_model": "flat",
+    "unit_price": "9.50",
+    "plan_prices": {},
+    "tiers": [],
+    "payment_timing": "postpaid",
+    "invoice_splitting": "consolidated_matriz",
+    "billing_cnpj": "27.645.190/0001-60",
+    "cnpjs": [
+      "27.645.190/0001-60",
+      "27.645.190/0002-41"
+    ],
+    "cutoff_day": 26,
+    "minimum_lives": 500,
+    "sla_business_days": 5,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "Única NF contra a matriz no 1º dia útil do mês seguinte",
+    "ambiguities": [
+      {
+        "code": "SLA_BREACH_CONSEQUENCE",
+        "title": "Descumprimento do SLA de 5 dias úteis (Cláusula 5.3)",
+        "description": "O contrato obriga informar movimentações em até 5 dias úteis, mas não prevê a regra financeira quando o cliente atrasa (a Estrela atrasou 76,7% dos eventos, enviando 43 saídas de outubro só em 05/11).",
+        "recommended_policy": "Definir política explícita: desligamentos informados fora do SLA de 5 dias úteis não geram crédito retroativo automático (ou exigem aprovação de exceção + checagem de uso no app), mantendo o piso de 500 vidas."
+      }
+    ]
+  },
+  {
+    "contract_id": "MP-2026-002",
+    "version": 1,
+    "cliente": "Faro Serviços",
+    "signed_date": "2026-01-14",
+    "pdf_filename": "faro-servicos.pdf",
+    "clause_ref": "Cláusula 4 (4.1 a 4.3)",
+    "clause_summary": "Pós-pago por vida, R$ 11,00/vida/mês. Inclusões e exclusões ocorridas durante o mês cobradas proporcionalmente aos dias de vigência de cada vida no mês de referência (pró-rata dia). NF no 1º dia útil do mês seguinte.",
+    "billing_unit": "vidas",
+    "counting_method": "pro_rata_day",
+    "pricing_model": "flat",
+    "unit_price": "11.00",
+    "plan_prices": {},
+    "tiers": [],
+    "payment_timing": "postpaid",
+    "invoice_splitting": "single_invoice",
+    "billing_cnpj": "71.403.268/0001-22",
+    "cnpjs": [
+      "71.403.268/0001-22"
+    ],
+    "cutoff_day": 31,
+    "minimum_lives": null,
+    "sla_business_days": null,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "1º dia útil do mês seguinte ao de referência",
+    "ambiguities": [
+      {
+        "code": "PRO_RATA_CONVENTION",
+        "title": "Convenção de cálculo do pró-rata dia (Cláusula 4.2)",
+        "description": "O contrato prevê pró-rata dia sem definir se o divisor é o número real de dias do mês (28/29/30/31) ou mês comercial (30 dias), nem se o dia do desligamento é incluso ou excluído da contagem.",
+        "recommended_policy": "Padronizar dias reais do mês calendário, inclusivo do dia de entrada e exclusivo do dia de saída (ex.: ativo ao final do dia), deixando a fórmula explícita no extrato."
+      }
+    ]
+  },
+  {
+    "contract_id": "MP-2024-057",
+    "version": 1,
+    "cliente": "Grupo Cedro",
+    "signed_date": "2024-11-18",
+    "pdf_filename": "grupo-cedro.pdf",
+    "clause_ref": "Cláusula 6 (6.1 a 6.3)",
+    "clause_summary": "Pós-pago por vida elegível, R$ 8,00/vida. Quantidade corresponde ao número máximo de vidas elegíveis alcançado no mês de referência (pico). Valor rateado entre as 3 empresas do grupo na proporção das vidas de cada uma, com NF própria por CNPJ no 1º dia útil do mês seguinte.",
+    "billing_unit": "vidas",
+    "counting_method": "monthly_peak",
+    "pricing_model": "flat",
+    "unit_price": "8.00",
+    "plan_prices": {},
+    "tiers": [],
+    "payment_timing": "postpaid",
+    "invoice_splitting": "proportional_per_cnpj",
+    "billing_cnpj": null,
+    "cnpjs": [
+      "33.718.402/0001-95",
+      "33.722.817/0001-32",
+      "33.727.529/0001-70"
+    ],
+    "cutoff_day": 31,
+    "minimum_lives": null,
+    "sla_business_days": null,
+    "pro_rata_denominator": "actual_month_days",
+    "pro_rata_exit_inclusive": false,
+    "prepaid_trueup_metric": "snapshot_day_26",
+    "apportionment_basis": "person_days",
+    "emission_rule": "Rateio proporcional em 3 NFs (1 por CNPJ) no 1º dia útil do mês seguinte",
+    "ambiguities": [
+      {
+        "code": "APPORTIONMENT_BASIS",
+        "title": "Critério de proporção no rateio multi-CNPJ (Cláusula 6.3)",
+        "description": "Em meses com transferência em massa entre CNPJs (126 vidas de Lojas Sul para Distribuição em 13/10), ratear pela proporção do dia do pico (02/10), pelos dias-vida do mês ou pelo último dia (31/10) desloca mais de R$ 940 entre as notas dos CNPJs.",
+        "recommended_policy": "Deduplicar vidas no nível do grupo para o pico e ratear pela proporção de dias-vida de cada CNPJ no mês, aplicando o método de maior resto (Hamilton) para zerar divergência de centavos."
+      }
+    ]
+  }
+]
